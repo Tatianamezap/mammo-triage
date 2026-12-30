@@ -1,0 +1,12 @@
+# Fase 1 — Fundamentos técnicos
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+jupyter>=1.0
+tqdm>=4.65
+
+# DICOM (Fase 4)
+pydicom>=2.4

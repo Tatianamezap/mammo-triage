@@ -1,0 +1,47 @@
+# Datos médicos — NUNCA subir al repo
+data/
+*.dcm
+*.dicom
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_metadata/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Resultados pesados (modelos entrenados, pesos)
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pkl
+checkpoints/
+
+# Logs
+*.log
+wandb/
+runs/
+lightning_logs/
